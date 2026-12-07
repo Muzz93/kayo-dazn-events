@@ -1,0 +1,230 @@
+{
+  "title": "Kayo SPORTS × DAZN Major Events",
+  "timezone": "Australia/Sydney",
+  "lastReviewed": "2026-12-07",
+  "refreshMinutes": 30,
+  "events": [
+    {
+      "name": "Australia v New Zealand · 1st Test",
+      "sport": "Cricket",
+      "date": "2026-12-09",
+      "endDate": "2026-12-13",
+      "startTime": null,
+      "venue": "Perth Stadium · Perth",
+      "rights": "Kayo SPORTS · Fox Cricket",
+      "note": "Test match · start time to be confirmed"
+    },
+    {
+      "name": "BBL|16 · Opening match",
+      "sport": "Cricket",
+      "date": "2026-12-12",
+      "startTime": "20:10",
+      "venue": "MA Chidambaram Stadium · Chennai",
+      "rights": "Kayo SPORTS · BBL",
+      "note": "Melbourne Renegades v Perth Scorchers · first ball 8:10pm AEDT"
+    },
+    {
+      "name": "Australia v New Zealand · 2nd Test",
+      "sport": "Cricket",
+      "date": "2026-12-17",
+      "endDate": "2026-12-21",
+      "startTime": null,
+      "venue": "Adelaide Oval · Adelaide",
+      "rights": "Kayo SPORTS · Fox Cricket",
+      "note": "Test match · start time to be confirmed"
+    },
+    {
+      "name": "Australia v New Zealand · Boxing Day Test",
+      "sport": "Cricket",
+      "date": "2026-12-26",
+      "endDate": "2026-12-30",
+      "startTime": null,
+      "venue": "MCG · Melbourne",
+      "rights": "Kayo SPORTS · Fox Cricket",
+      "note": "Test match · start time to be confirmed"
+    },
+    {
+      "name": "Australia v New Zealand · New Year's Test",
+      "sport": "Cricket",
+      "date": "2027-01-04",
+      "endDate": "2027-01-08",
+      "startTime": null,
+      "venue": "SCG · Sydney",
+      "rights": "Kayo SPORTS · Fox Cricket",
+      "note": "Test match · start time to be confirmed"
+    },
+    {
+      "name": "Australian Open",
+      "sport": "Tennis",
+      "date": "2027-01-11",
+      "endDate": "2027-01-31",
+      "startTime": null,
+      "venue": "Melbourne Park · Melbourne",
+      "rights": "Broadcast availability to confirm",
+      "note": "Tournament opening day"
+    },
+    {
+      "name": "BBL|16 · Final",
+      "sport": "Cricket",
+      "date": "2027-01-26",
+      "startTime": null,
+      "venue": "Venue TBC",
+      "rights": "Kayo SPORTS · BBL",
+      "note": "Final date published · venue and start time TBC"
+    },
+    {
+      "name": "UFC Fight Night · Sydney",
+      "sport": "Combat",
+      "date": "2027-02-07",
+      "startTime": null,
+      "venue": "Sydney · venue TBC",
+      "rights": "Check Australian event rights closer to event",
+      "note": "Event date listed · card and start time TBC"
+    },
+    {
+      "name": "Super Bowl LXI",
+      "sport": "American Sports",
+      "date": "2027-02-15",
+      "startTime": null,
+      "venue": "SoFi Stadium · Inglewood, California",
+      "rights": "Kayo SPORTS · ESPN agreement; confirm event feed",
+      "note": "US game date is 14 February · Australian date is 15 February"
+    },
+    {
+      "name": "NBA Playoffs · opening",
+      "sport": "Basketball",
+      "date": "2027-04-18",
+      "startTime": null,
+      "venue": "Various arenas · North America",
+      "rights": "Kayo SPORTS · ESPN",
+      "note": "NBA published 17 April US start date · 18 April in Sydney"
+    },
+    {
+      "name": "Super Rugby Pacific · season begins",
+      "sport": "Rugby Union",
+      "date": "2027-02-12",
+      "startTime": null,
+      "venue": "Various venues",
+      "rights": "Check local broadcast schedule",
+      "note": "Competition opening weekend"
+    },
+    {
+      "name": "DUNLOP Sydney Super440",
+      "sport": "Motorsport",
+      "date": "2027-02-26",
+      "endDate": "2027-02-28",
+      "startTime": null,
+      "venue": "Sydney Motorsport Park · Sydney",
+      "rights": "Kayo SPORTS · Supercars",
+      "note": "2027 Supercars season opener"
+    },
+    {
+      "name": "AAMI AFL Origin · WA v SA",
+      "sport": "AFL",
+      "date": "2027-02-27",
+      "startTime": "19:40",
+      "venue": "Optus Stadium · Perth",
+      "rights": "Kayo SPORTS · AFL",
+      "note": "Published start 4:40pm AWST / 7:40pm AEDT"
+    },
+    {
+      "name": "NRL · Las Vegas season opener",
+      "sport": "Rugby League",
+      "date": "2027-02-28",
+      "startTime": null,
+      "venue": "Allegiant Stadium · Las Vegas",
+      "rights": "Kayo SPORTS · Kayo League",
+      "note": "Australian calendar date · played 27 February US time"
+    },
+    {
+      "name": "150th Anniversary Test · Australia v England",
+      "sport": "Cricket",
+      "date": "2027-03-11",
+      "endDate": "2027-03-15",
+      "startTime": null,
+      "venue": "MCG · Melbourne",
+      "rights": "Kayo SPORTS · Fox Cricket",
+      "note": "Day-night Test · session times TBC"
+    },
+    {
+      "name": "AFL Premiership · Round 1",
+      "sport": "AFL",
+      "date": "2027-03-17",
+      "endDate": "2027-03-21",
+      "startTime": null,
+      "venue": "Various venues",
+      "rights": "Kayo SPORTS · Kayo Footy",
+      "note": "Opening round window"
+    },
+    {
+      "name": "Formula 1 · Australian Grand Prix",
+      "sport": "Motorsport",
+      "date": "2027-04-02",
+      "endDate": "2027-04-04",
+      "startTime": null,
+      "venue": "Albert Park · Melbourne",
+      "rights": "Kayo SPORTS · Formula 1",
+      "note": "Race weekend · media day 1 April; on-track sessions begin 2 April · session times TBC"
+    },
+    {
+      "name": "AFL Gather Round",
+      "sport": "AFL",
+      "date": "2027-04-08",
+      "endDate": "2027-04-11",
+      "startTime": null,
+      "venue": "Adelaide · South Australia",
+      "rights": "Kayo SPORTS · Kayo Footy",
+      "note": "Round-wide event window"
+    },
+    {
+      "name": "NRL Magic Round",
+      "sport": "Rugby League",
+      "date": "2027-05-13",
+      "endDate": "2027-05-16",
+      "startTime": null,
+      "venue": "Suncorp Stadium · Brisbane",
+      "rights": "Kayo SPORTS · Kayo League",
+      "note": "Nine matches across four days"
+    },
+    {
+      "name": "Supercars · Repco Bathurst 1000",
+      "sport": "Motorsport",
+      "date": "2027-10-07",
+      "endDate": "2027-10-10",
+      "startTime": null,
+      "venue": "Mount Panorama · Bathurst",
+      "rights": "Kayo SPORTS · Supercars",
+      "note": "Enduro Cup feature event"
+    },
+    {
+      "name": "Men's Rugby World Cup · opening",
+      "sport": "Rugby Union",
+      "date": "2027-10-01",
+      "endDate": "2027-11-13",
+      "startTime": null,
+      "venue": "Australia · multiple host cities",
+      "rights": "Check broadcast schedule",
+      "note": "Tournament opening date"
+    },
+    {
+      "name": "ICC Men's Cricket World Cup",
+      "sport": "Cricket",
+      "date": "2027-10-02",
+      "endDate": "2027-11-21",
+      "startTime": null,
+      "venue": "South Africa, Zimbabwe and Namibia",
+      "rights": "Check Australian rights and schedule",
+      "note": "Tournament window · match fixtures TBC"
+    },
+    {
+      "name": "Supercars · Adelaide Grand Final",
+      "sport": "Motorsport",
+      "date": "2027-11-25",
+      "endDate": "2027-11-28",
+      "startTime": null,
+      "venue": "Adelaide Street Circuit · Adelaide",
+      "rights": "Kayo SPORTS · Supercars",
+      "note": "2027 season finale"
+    }
+  ]
+}
