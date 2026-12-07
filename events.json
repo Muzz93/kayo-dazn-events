@@ -9,10 +9,10 @@
       "sport": "Cricket",
       "date": "2026-12-09",
       "endDate": "2026-12-13",
-      "startTime": null,
+      "startTime": "13:20",
       "venue": "Perth Stadium · Perth",
       "rights": "Kayo SPORTS · Fox Cricket",
-      "note": "Test match · start time to be confirmed"
+      "note": "Test match · first ball 13:20"
     },
     {
       "name": "BBL|16 · Opening match",
@@ -28,30 +28,30 @@
       "sport": "Cricket",
       "date": "2026-12-17",
       "endDate": "2026-12-21",
-      "startTime": null,
+      "startTime": "11:30",
       "venue": "Adelaide Oval · Adelaide",
       "rights": "Kayo SPORTS · Fox Cricket",
-      "note": "Test match · start time to be confirmed"
+      "note": "Test match · first ball 11:30"
     },
     {
       "name": "Australia v New Zealand · Boxing Day Test",
       "sport": "Cricket",
       "date": "2026-12-26",
       "endDate": "2026-12-30",
-      "startTime": null,
+      "startTime": "10:30",
       "venue": "MCG · Melbourne",
       "rights": "Kayo SPORTS · Fox Cricket",
-      "note": "Test match · start time to be confirmed"
+      "note": "Test match · first ball 10:30"
     },
     {
       "name": "Australia v New Zealand · New Year's Test",
       "sport": "Cricket",
       "date": "2027-01-04",
       "endDate": "2027-01-08",
-      "startTime": null,
+      "startTime": "10:30",
       "venue": "SCG · Sydney",
       "rights": "Kayo SPORTS · Fox Cricket",
-      "note": "Test match · start time to be confirmed"
+      "note": "Test match · first ball 10:30"
     },
     {
       "name": "Australian Open",
@@ -141,10 +141,10 @@
       "sport": "Cricket",
       "date": "2027-03-11",
       "endDate": "2027-03-15",
-      "startTime": null,
+      "startTime": "14:00",
       "venue": "MCG · Melbourne",
       "rights": "Kayo SPORTS · Fox Cricket",
-      "note": "Day-night Test · session times TBC"
+      "note": "Day-night Test · first ball 14:00"
     },
     {
       "name": "AFL Premiership · Round 1",
