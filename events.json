@@ -1,9 +1,19 @@
 {
   "title": "Kayo SPORTS × DAZN Major Events",
   "timezone": "Australia/Sydney",
-  "lastReviewed": "2026-12-07",
+  "lastReviewed": "2026-12-08",
   "refreshMinutes": 30,
   "events": [
+    {
+      "name": "Lexus Pipe Masters · Event 12",
+      "sport": "Surfing",
+      "date": "2026-12-08",
+      "endDate": "2026-12-20",
+      "startTime": null,
+      "venue": "Banzai Pipeline · Oʻahu, Hawaii",
+      "rights": "Broadcast availability to confirm",
+      "note": "WSL Championship Tour holding period · contest days depend on surf conditions; daily start time TBC"
+    },
     {
       "name": "Australia v New Zealand · 1st Test",
       "sport": "Cricket",
@@ -82,24 +92,6 @@
       "note": "Event date listed · card and start time TBC"
     },
     {
-      "name": "Super Bowl LXI",
-      "sport": "American Sports",
-      "date": "2027-02-15",
-      "startTime": null,
-      "venue": "SoFi Stadium · Inglewood, California",
-      "rights": "Kayo SPORTS · ESPN agreement; confirm event feed",
-      "note": "US game date is 14 February · Australian date is 15 February"
-    },
-    {
-      "name": "NBA Playoffs · opening",
-      "sport": "Basketball",
-      "date": "2027-04-18",
-      "startTime": null,
-      "venue": "Various arenas · North America",
-      "rights": "Kayo SPORTS · ESPN",
-      "note": "NBA published 17 April US start date · 18 April in Sydney"
-    },
-    {
       "name": "Super Rugby Pacific · season begins",
       "sport": "Rugby Union",
       "date": "2027-02-12",
@@ -107,6 +99,15 @@
       "venue": "Various venues",
       "rights": "Check local broadcast schedule",
       "note": "Competition opening weekend"
+    },
+    {
+      "name": "Super Bowl LXI",
+      "sport": "American Sports",
+      "date": "2027-02-15",
+      "startTime": null,
+      "venue": "SoFi Stadium · Inglewood, California",
+      "rights": "Kayo SPORTS · ESPN agreement; confirm event feed",
+      "note": "US game date is 14 February · Australian date is 15 February"
     },
     {
       "name": "DUNLOP Sydney Super440",
@@ -177,6 +178,15 @@
       "note": "Round-wide event window"
     },
     {
+      "name": "NBA Playoffs · opening",
+      "sport": "Basketball",
+      "date": "2027-04-18",
+      "startTime": null,
+      "venue": "Various arenas · North America",
+      "rights": "Kayo SPORTS · ESPN",
+      "note": "NBA published 17 April US start date · 18 April in Sydney"
+    },
+    {
       "name": "NRL Magic Round",
       "sport": "Rugby League",
       "date": "2027-05-13",
@@ -185,16 +195,6 @@
       "venue": "Suncorp Stadium · Brisbane",
       "rights": "Kayo SPORTS · Kayo League",
       "note": "Nine matches across four days"
-    },
-    {
-      "name": "Supercars · Repco Bathurst 1000",
-      "sport": "Motorsport",
-      "date": "2027-10-07",
-      "endDate": "2027-10-10",
-      "startTime": null,
-      "venue": "Mount Panorama · Bathurst",
-      "rights": "Kayo SPORTS · Supercars",
-      "note": "Enduro Cup feature event"
     },
     {
       "name": "Men's Rugby World Cup · opening",
@@ -215,6 +215,16 @@
       "venue": "South Africa, Zimbabwe and Namibia",
       "rights": "Check Australian rights and schedule",
       "note": "Tournament window · match fixtures TBC"
+    },
+    {
+      "name": "Supercars · Repco Bathurst 1000",
+      "sport": "Motorsport",
+      "date": "2027-10-07",
+      "endDate": "2027-10-10",
+      "startTime": null,
+      "venue": "Mount Panorama · Bathurst",
+      "rights": "Kayo SPORTS · Supercars",
+      "note": "Enduro Cup feature event"
     },
     {
       "name": "Supercars · Adelaide Grand Final",
