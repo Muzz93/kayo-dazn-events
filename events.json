@@ -1,7 +1,7 @@
 {
   "title": "Kayo SPORTS × DAZN Major Events",
   "timezone": "Australia/Sydney",
-  "lastReviewed": "2026-12-08",
+  "lastReviewed": "2026-12-11",
   "refreshMinutes": 30,
   "events": [
     {
@@ -25,6 +25,24 @@
       "note": "Test match · first ball 13:20"
     },
     {
+      "name": "Udinese v Frosinone",
+      "sport": "Football",
+      "date": "2026-12-12",
+      "startTime": "06:45",
+      "venue": "Serie A · Italy",
+      "rights": "beIN SPORTS Australia",
+      "note": "Serie A · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Elche v Sevilla",
+      "sport": "Football",
+      "date": "2026-12-12",
+      "startTime": "07:00",
+      "venue": "LaLiga · Spain",
+      "rights": "beIN SPORTS Australia",
+      "note": "LaLiga · listed on beIN SPORTS Australia"
+    },
+    {
       "name": "BBL|16 · Opening match",
       "sport": "Cricket",
       "date": "2026-12-12",
@@ -32,6 +50,87 @@
       "venue": "MA Chidambaram Stadium · Chennai",
       "rights": "Kayo SPORTS · BBL",
       "note": "Melbourne Renegades v Perth Scorchers · first ball 8:10pm AEDT"
+    },
+    {
+      "name": "Levante v Deportivo Alaves",
+      "sport": "Football",
+      "date": "2026-12-13",
+      "startTime": "00:00",
+      "venue": "LaLiga · Spain",
+      "rights": "beIN SPORTS Australia",
+      "note": "LaLiga Matchday 16 · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Cagliari v Venezia",
+      "sport": "Football",
+      "date": "2026-12-13",
+      "startTime": "01:00",
+      "venue": "Serie A · Italy",
+      "rights": "beIN SPORTS Australia",
+      "note": "Serie A · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Borussia Dortmund v FC Augsburg",
+      "sport": "Football",
+      "date": "2026-12-13",
+      "startTime": "01:30",
+      "venue": "Bundesliga · Germany",
+      "rights": "beIN SPORTS Australia",
+      "note": "Bundesliga Matchday 13 · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Villarreal v Rayo Vallecano",
+      "sport": "Football",
+      "date": "2026-12-13",
+      "startTime": "02:15",
+      "venue": "LaLiga · Spain",
+      "rights": "beIN SPORTS Australia",
+      "note": "LaLiga Matchday 16 · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Malaga v Barcelona",
+      "sport": "Football",
+      "date": "2026-12-13",
+      "startTime": "04:30",
+      "venue": "LaLiga · Spain",
+      "rights": "beIN SPORTS Australia",
+      "note": "LaLiga Matchday 16 · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Como 1907 v Bologna",
+      "sport": "Football",
+      "date": "2026-12-13",
+      "startTime": "06:45",
+      "venue": "Serie A · Italy",
+      "rights": "beIN SPORTS Australia",
+      "note": "Serie A · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Real Betis v Racing de Santander",
+      "sport": "Football",
+      "date": "2026-12-13",
+      "startTime": "07:00",
+      "venue": "LaLiga · Spain",
+      "rights": "beIN SPORTS Australia",
+      "note": "LaLiga Matchday 16 · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Lazio v Roma",
+      "sport": "Football",
+      "date": "2026-12-13",
+      "startTime": "22:30",
+      "venue": "Serie A · Italy",
+      "rights": "beIN SPORTS Australia",
+      "note": "Serie A · Derby della Capitale · listed on beIN SPORTS Australia"
+    },
+    {
+      "name": "Atletico Madrid v Valencia",
+      "sport": "Football",
+      "date": "2026-12-14",
+      "startTime": "00:00",
+      "venue": "LaLiga · Spain",
+      "rights": "beIN SPORTS Australia",
+      "note": "LaLiga Matchday 16 · listed on beIN SPORTS Australia"
     },
     {
       "name": "Australia v New Zealand · 2nd Test",
